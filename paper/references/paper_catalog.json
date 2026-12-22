@@ -1,0 +1,6 @@
+[
+ {"key": "persist2026", "title": "Beyond Pixel Histories: World Models with Persistent 3D State", "pdf_url": "https://arxiv.org/pdf/2603.03482", "repositories": ["https://github.com/francelico/PERSIST"]},
+ {"key": "ctrlworld2025", "title": "Ctrl-World: A Controllable Generative World Model for Robot Manipulation", "pdf_url": "https://arxiv.org/pdf/2510.10125", "repositories": ["https://github.com/Robert-gyj/Ctrl-World"]},
+ {"key": "persistworld2026", "title": "Persistent Robot World Models: Stabilizing Multi-Step Rollouts via Reinforcement Learning", "pdf_url": "https://arxiv.org/pdf/2603.25685", "repositories": ["https://github.com/Jai2500/PersistWorld"]},
+ {"key": "roboworld2026", "title": "RoboWorld: Fast and Reliable Neural Simulators for Generalist Robot Policy Evaluation", "pdf_url": "https://arxiv.org/pdf/2607.01060", "repositories": []}
+]
